@@ -28942,7 +28942,7 @@
     "name": "ExcaVelo",
     "author": "bibleCode21",
     "description": "Transform raw memos into structured notes (meeting minutes, 1:1s, daily) using Claude. Works with Claude Code subscription or Anthropic API key. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "biblecode21/excavelo"
+    "repo": "bibleCode21/excavelo"
   },
   {
     "id": "formula-forge",
